@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AI in Academia | BGU FDP</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" type="image/jpeg" href="download (10).jfif" />
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
     <script>
@@ -144,6 +145,23 @@
         ::-webkit-scrollbar-track { background: #f8fafc; }
         ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
         ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+        @keyframes logoPopIn {
+            0% {
+                opacity: 0;
+                transform: scale(0.5) translateY(-20px);
+            }
+            60% {
+                transform: scale(1.1) translateY(5px);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+            }
+        }
+        .logo-animate {
+            animation: logoPopIn 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+        }
     </style>
 </head>
 <body class="antialiased selection:bg-brand-lightgreen selection:text-white">
@@ -154,7 +172,7 @@
         <div class="max-w-7xl mx-auto flex justify-between items-center">
             <div class="flex items-center gap-4">
                 <div class="w-12 h-12 rounded-lg bg-white shadow-md flex items-center justify-center border border-slate-100 p-1 overflow-hidden">
-                    <img src="download (10).jfif" alt="BGU Logo" class="w-full h-full object-contain">
+                    <img src="download (10).jfif" alt="BGU Logo" class="w-full h-full object-contain logo-animate">
                 </div>
                 <div>
                     <h1 class="font-bold text-lg tracking-wide text-slate-800">Birla Global University</h1>
@@ -428,9 +446,9 @@
                         </div>
                     </div>
 
-                    <button class="bg-brand-yellow text-slate-900 font-bold py-4 px-10 rounded-full hover:bg-amber-400 transition-all shadow-xl hover:-translate-y-1 text-lg">
+                    <a href="https://forms.gle/xmRsh3fATs2YzPyP6" target="_blank" class="inline-block text-center bg-brand-yellow text-slate-900 font-bold py-4 px-10 rounded-full hover:bg-amber-400 transition-all shadow-xl hover:-translate-y-1 text-lg">
                         Complete Registration Form
-                    </button>
+                    </a>
                 </div>
 
                 <!-- QR Code Block matching poster -->
